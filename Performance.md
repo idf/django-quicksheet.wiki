@@ -1,0 +1,1 @@
+Never ever do database access in `lambda` functions for map and filter.
