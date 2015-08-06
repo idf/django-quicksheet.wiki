@@ -1,18 +1,11 @@
-Initialize DB:
-```
-python manage.py syncdb 
-```
+`python manage.py syncdb` is deprecated.
 
-If change existing models:
+If change existing models or add new models:
 ```
 python manage.py makemigrations
 python manage.py migrate
 ```
 
-If only add new models:
-```
-python manage.py syncdb
-```
 
 Sync two tables:
 
