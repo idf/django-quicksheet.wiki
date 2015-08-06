@@ -9,9 +9,9 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
-If add new models:
+If only add new models:
 ```
-python manage.py migrate
+python manage.py syncdb
 ```
 
 Sync two tables:
