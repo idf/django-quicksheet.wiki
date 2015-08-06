@@ -47,7 +47,7 @@ def cache_per_user(ttl=None, prefix=None, cache_post=False):
 def clean(cache_prefix, user_id):
   # Note: This deletes all cache based on a wildcard pattern matching the
   # prefix of view_cache:cache_prefix:<user_id>*"
-  CACHE_KEY = 'view_cache:%s*' % _cache_get_key(name, user_id)
+  CACHE_KEY = 'view_cache:%s*' % _cache_get_key(cache_prefix, user_id)
 
   # DummyCache backend does not have delete_pattern.
   if hasattr(cache, 'delete_pattern'):
