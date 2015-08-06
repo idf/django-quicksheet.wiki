@@ -22,3 +22,5 @@ if __name__ == "__main__":
     execute_from_command_line(sys.argv)
 ```
 
+When import the settings, use `from django.conf import settings`
+It will automatically choose the active settings for the correct environment.
