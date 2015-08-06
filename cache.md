@@ -1,7 +1,7 @@
 ```python
-@cache_utils.cache_per_user(ttl=datetime.timedelta(minutes=15).seconds)
+@cache_utils.cache_per_user(ttl=datetime.timedelta(minutes=30).seconds)
 @login_required
-def progress(request):
+def view_func(request):
   pass 
 ```
 
@@ -44,9 +44,9 @@ def cache_per_user(ttl=None, prefix=None, cache_post=False):
     return decorator
 
 
-def clean(name, user_id):
+def clean(cache_prefix, user_id):
   # Note: This deletes all cache based on a wildcard pattern matching the
-  # prefix of view_cache:question_list:<user_id>*"
+  # prefix of view_cache:cache_prefix:<user_id>*"
   CACHE_KEY = 'view_cache:%s*' % _cache_get_key(name, user_id)
 
   # DummyCache backend does not have delete_pattern.
@@ -60,6 +60,6 @@ def _cache_get_key(*args, **kwargs):
         serialize.append(str(arg))
     for key, arg in kwargs.items():
         serialize.append(str(key))
-        serialise.append(str(arg))
+        serialize.append(str(arg))
     return ":".join(serialise)
 ```
