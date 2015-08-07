@@ -18,3 +18,5 @@ Or use the method decorator:
 def view_func(request):
   pass
 ```
+
+Atomic blocks can be nested. In this case, when an inner block completes successfully, its effects can still be rolled back if an exception is raised in the outer block at a later point.
