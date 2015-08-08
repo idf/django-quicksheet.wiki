@@ -19,3 +19,12 @@ http://stackoverflow.com/questions/5814190/backwards-migration-with-django-south
 **Bulk Create** https://docs.djangoproject.com/en/1.8/ref/models/querysets/#bulk-create  
 **Transaction** http://voorloopnul.com/blog/doing-bulk-update-and-bulk-create-with-django-orm/  
 
+# Large Table Iteration, Avoid MemoryError
+Iterate through large table and bulk creation are memory hungry. Multiple errors:
+
+1. process killed by OS
+1. MemoryError exception in Django
+
+http://stackoverflow.com/questions/14144408/memory-efficient-constant-and-speed-optimized-iteration-over-a-large-table-in
+
+**Rule of Thumb**: Use **RAW SQL** for server-side cursor. 
