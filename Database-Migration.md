@@ -29,6 +29,8 @@ http://stackoverflow.com/questions/14144408/memory-efficient-constant-and-speed-
 
 **Rule of Thumb**: Use **RAW SQL** for server-side cursor. 
 
+Object-relational mapping frameworks remove a lot of grunt work, but can become a problem of their own when people try too hard to ignore the database and query performance suffers.
+
 # Recover Dropped Tables
 Accidentally Dropped One Table. How To Recover It?
 ```
