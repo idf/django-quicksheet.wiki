@@ -28,3 +28,9 @@ Iterate through large table and bulk creation are memory hungry. Multiple errors
 http://stackoverflow.com/questions/14144408/memory-efficient-constant-and-speed-optimized-iteration-over-a-large-table-in
 
 **Rule of Thumb**: Use **RAW SQL** for server-side cursor. 
+
+# Recover Dropped Table
+Accidentally Dropped One Table. How To Recover It?
+```
+python manage.py sqlmigrate <app_name> 0001 | python manage.py dbshell
+```
