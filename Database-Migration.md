@@ -29,7 +29,7 @@ http://stackoverflow.com/questions/14144408/memory-efficient-constant-and-speed-
 
 **Rule of Thumb**: Use **RAW SQL** for server-side cursor. 
 
-# Recover Dropped Table
+# Recover Dropped Tables
 Accidentally Dropped One Table. How To Recover It?
 ```
 python manage.py sqlmigrate <app_name> 0001 | python manage.py dbshell
