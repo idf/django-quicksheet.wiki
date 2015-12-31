@@ -1,3 +1,13 @@
+# Advanced query
+Query with IN `__in` and NOT IN `.exclude()` and INNER JOIN `select_related`
+```python
+ret = A.objects.filter(
+    attr1__in=lst).exclude(
+    attr2__in=B.objects.filter(
+        user=user).select_related('A').values('A__attr2')
+)
+```
+
 # Atomic update
 Basics:
 ```python
