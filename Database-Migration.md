@@ -41,3 +41,8 @@ python manage.py sqlmigrate <app_name> 0001 | python manage.py dbshell
 ```
 ./manage.py migrate --fake <app-name> zero
 ```
+
+# Go to version:
+```
+./manage.py migrate --fake <app-name> 0001
+```
