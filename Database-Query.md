@@ -16,6 +16,9 @@ Basics:
 
 Self-increment needs to use atomic transaction:
 ```python 
+from django.db import transaction
+
+
 with transaction.atomic():
   count = Count.objects.select_for_update().get(id=id)
   count.val += 1
