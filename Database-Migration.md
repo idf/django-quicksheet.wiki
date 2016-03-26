@@ -6,6 +6,11 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
+Migrate to previous version (e.g. undo a migration)
+```sh
+python manage.py migrate <app_name> 0001
+```
+
 
 Sync two tables:
 
