@@ -1,11 +1,16 @@
 # Advanced query
 Query with IN `__in` and NOT IN `.exclude()` and INNER JOIN `select_related`
-```python
+```py
 ret = A.objects.filter(
     attr1__in=lst).exclude(
     attr2__in=B.objects.filter(
         user=user).select_related('A').values('A__attr2')
 )
+```
+
+**select_related** can following multiple FK as multiple INNER JOIN
+```py
+A.objects.all().select_related('B').select_related('B__C')
 ```
 
 # Atomic update
